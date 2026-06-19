@@ -1,0 +1,1 @@
+![Chessboard Screenshot](chessboard.png)
